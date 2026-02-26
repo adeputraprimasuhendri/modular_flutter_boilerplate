@@ -37,6 +37,8 @@ dependencies:
     path: ../auth_module
   screener_module:
     path: ../screener_module
+  design_system:
+    path: ../design_system
   flutter_modular: ^6.4.1
 
   # The following adds the Cupertino Icons font to your application.

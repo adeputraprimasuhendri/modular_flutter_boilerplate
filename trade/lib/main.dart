@@ -3,6 +3,7 @@ import 'package:core/core.dart';
 import 'package:auth_module/auth_module.dart';
 import 'package:screener_module/screener_module.dart';
 import 'package:flutter_modular/flutter_modular.dart';
+import 'package:design_system/design_system.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -41,10 +42,9 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp.router(
       title: 'Trade App',
-      theme: ThemeData(
-        colorScheme: ColorScheme.fromSeed(seedColor: Colors.blue),
-        useMaterial3: true,
-      ),
+      theme: AppTheme.lightTheme,
+      darkTheme: AppTheme.darkTheme,
+      themeMode: ThemeMode.system,
       routerConfig: Modular.routerConfig,
       debugShowCheckedModeBanner: false,
     );
